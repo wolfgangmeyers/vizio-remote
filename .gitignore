@@ -1,0 +1,39 @@
+# Gradle / Kotlin caches and generated build output
+.gradle/
+.kotlin/
+**/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Machine-specific Android SDK and IDE settings
+local.properties
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Signing keys and local secrets (never publish)
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+key.properties
+keystore.properties
+signing.properties
+.env
+.env.*
+!.env.example
+
+# Generated packages, logs, and OS files
+*.apk
+*.aab
+*.apks
+*.hprof
+*.log
+.DS_Store
+Thumbs.db
+*~
